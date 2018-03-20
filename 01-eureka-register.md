@@ -17,7 +17,7 @@
     `server.port=1001`  
     `server.port=1002`
 
-* 默认使用hostname进行对外发布,在开发机上很容易先无法注册,所以建议将其设置为使用ip.
+* 默认使用hostname进行对外发布,在开发机上很容易出现无法注册,所以建议将其设置为使用ip.
 
     `eureka.instance.prefer-ip-address=true`
 
