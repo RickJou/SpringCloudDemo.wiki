@@ -25,4 +25,5 @@
 ###  [zuul-api-gateway](https://github.com/RickJou/SpringCloudDemo/wiki/06-zuul-api-gateway) -- zuul实现的api网关
 
 ## Spring Cloud 版本选择
+
 ![Spring Cloud版本选择](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/SpringCloud%E7%89%88%E6%9C%AC%E9%80%89%E6%8B%A9.png)
