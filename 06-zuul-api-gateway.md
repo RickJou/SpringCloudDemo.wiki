@@ -15,7 +15,7 @@
 
     `#zuul.routes.eureka-consumer-ribbon.serviceId=eureka-consumer-ribbon`
 
-#关闭默认的映射配置
+* 关闭默认的映射配置
 
     基于安全的考虑,如果不使用默认的映射,那么一定要关闭!
 
