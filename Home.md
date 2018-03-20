@@ -1,6 +1,6 @@
 # Spring Cloud Demo 分享!
 
-##如何使用
+## 如何使用
 1. 安装gitlab 和 TreeSource
 
     [安装文档](https://github.com/RickJou/SpringCloudDemo/tree/master/readme)
@@ -15,7 +15,7 @@
 
    注意启动顺序为:注册中心-->配置中心-->服务生产者-->服务消费者(ribbon和feign)-->zuul网关
 
-##组件
+## 组件
 
 ###  [eureka-register](https://github.com/RickJou/SpringCloudDemo/wiki/01-eureka-register)-- 统一注册中心
 ###  [configure-center](https://github.com/RickJou/SpringCloudDemo/wiki/02-configure-center) -- 统一配置中心
