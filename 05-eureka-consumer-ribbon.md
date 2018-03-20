@@ -103,5 +103,7 @@
     `#circuitBreaker.forceClosed=true`
 
 * 服务降级
+
     #调用线程允许请求HystrixCommand.GetFallback()的最大数量，默认10。超出时将会有异常抛出，注意：该项配置对于THREAD隔离模式也起作用
+
     `hystrix.command.default.fallback.isolation.semaphore.maxConcurrentRequests=10`
