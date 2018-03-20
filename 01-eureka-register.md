@@ -31,3 +31,7 @@
 
     `eureka.server.enable-self-preservation=false`
 
+* 先启动的节点将会出现连接超时异常
+
+    此情况属于正常情况,因为先启动的节点将要向其他节点进行注册,此时其他节点还没有启动.
+
