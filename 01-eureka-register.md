@@ -1,3 +1,11 @@
+### Eureka Server 注册中心
+
+![Eureka 注册中心](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E6%B3%A8%E5%86%8C%E4%B8%AD%E5%BF%83(Eureka).png)
+
+### Consul 注册中心(后期可能会切换)
+
+![Consul 注册中心](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E6%B3%A8%E5%86%8C%E4%B8%AD%E5%BF%83(Consul).png)
+
 ### 重要配置
 [application-registry1.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/eureka-register/src/main/resources/application-registry1.properties)
 
