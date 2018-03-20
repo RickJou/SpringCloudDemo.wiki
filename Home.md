@@ -15,6 +15,12 @@
 
    注意启动顺序为:注册中心-->配置中心-->服务生产者-->服务消费者(ribbon和feign)-->zuul网关
 
+
+## Spring Cloud 版本选择
+
+![Spring Cloud版本选择](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/SpringCloud%E7%89%88%E6%9C%AC%E9%80%89%E6%8B%A9.png)
+
+
 ## 组件
 
 ###  [eureka-register](https://github.com/RickJou/SpringCloudDemo/wiki/01-eureka-register)-- 统一注册中心
@@ -24,7 +30,3 @@
 ###  [eureka-consumer-ribbon](https://github.com/RickJou/SpringCloudDemo/wiki/05-eureka-consumer-ribbon) -- ribbon实现的服务消费者
 ###  [zuul-api-gateway](https://github.com/RickJou/SpringCloudDemo/wiki/06-zuul-api-gateway) -- zuul实现的api网关
 
-
-## Spring Cloud 版本选择
-
-![Spring Cloud版本选择](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/SpringCloud%E7%89%88%E6%9C%AC%E9%80%89%E6%8B%A9.png)
