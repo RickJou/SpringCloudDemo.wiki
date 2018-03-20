@@ -30,7 +30,7 @@
 
 ![版本控制列表](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/SpringCloud%20%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%E5%88%97%E8%A1%A8.jpg)
 
-## 组件
+## 分享组件
 
 ###  [eureka-register](https://github.com/RickJou/SpringCloudDemo/wiki/01-eureka-register)-- 统一注册中心
 ###  [configure-center](https://github.com/RickJou/SpringCloudDemo/wiki/02-configure-center) -- 统一配置中心
