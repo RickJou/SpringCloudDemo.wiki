@@ -16,3 +16,9 @@
 
     `eureka.client.serviceUrl.defaultZone=http://127.0.0.1:1002/eureka/`  
     `eureka.client.serviceUrl.defaultZone=http://127.0.0.1:1002/eureka/`
+
+* 关闭因心跳而剔除保护机制
+    Eureka Server会统计心跳失败比率正在15分钟之内是否低于85%,如果出现低于的情况会保留注册实例信息,让这些实例不会过期.但是如果这些实例本身不可用,那么在调用该些服务时则会出现异常.(开发环境经常启停服务,非常容易导致该种现象出现;生产环境则是由于网络不稳定的情况.)
+
+    `eureka.server.enable-self-preservation=false`
+
