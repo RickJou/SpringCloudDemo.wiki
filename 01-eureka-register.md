@@ -1,5 +1,6 @@
 ### 重要配置
 [application-registry1.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/eureka-register/src/main/resources/application-registry1.properties)
+
 [application-registry2.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/eureka-register/src/main/resources/application-registry2.properties)
 
 ### 注意事项
