@@ -20,3 +20,11 @@
     基于安全的考虑,如果不使用默认的映射,那么一定要关闭!
 
     `#zuul.ignored-services=*`
+
+* 不使用默认的映射规则,如:
+
+    以下配置是将网关接收到/**eureka-consumer-A**/** 的请求在经过过滤器处理后分发到eureka-consumer-ribbon服务
+
+    `zuul.routes.eureka-consumer-ribbon.path=/eureka-consumer-A/**`
+
+    `zuul.routes.eureka-consumer-ribbon.serviceId=eureka-consumer-ribbon`
