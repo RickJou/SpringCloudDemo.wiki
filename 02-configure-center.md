@@ -28,40 +28,48 @@
 
 ### 客户端如何通过配置中心读取gitlab上的配置?
 
-* 程序启动加载顺序说明
+1. 客户端配置文件
 
-    在于application.properties同级的目录下放置bootstrap.properties文件,程序在启动时,优先加载bootstrap.properties.
+    * 程序启动加载顺序说明
 
-* 参考文件
+        在于application.properties同级的目录下放置bootstrap.properties文件,程序在启动时,优先加载bootstrap.properties.
 
-    [bootstrap.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/eureka-consumer-ribbon/src/main/resources/bootstrap.properties)
+    * 参考文件
 
-* 配置详解
+        [bootstrap.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/eureka-consumer-ribbon/src/main/resources/bootstrap.properties)
 
-    读取 **common-config,eureka-consumer-ribbon** 两个目录下的配置文件
+    * 配置详解
 
-    `spring.cloud.config.name=common-config,eureka-consumer-ribbon`
+        读取 **common-config,eureka-consumer-ribbon** 两个目录下的配置文件
 
-    读取配置文件环境为**dev**
+        `spring.cloud.config.name=common-config,eureka-consumer-ribbon`
 
-    `spring.cloud.config.profile=dev`
+        读取配置文件环境为**dev**
 
-    读取配置文件分支为**master**
+        `spring.cloud.config.profile=dev`
 
-    `spring.cloud.config.label=master`
+        读取配置文件分支为**master**
 
-    配置中心(Srping Cloud Config)服务所在ip和对外提供服务的端口
+        `spring.cloud.config.label=master`
 
-    `spring.cloud.config.uri=http://127.0.0.1:7001`
+        配置中心(Srping Cloud Config)服务所在ip和对外提供服务的端口
+
+        `spring.cloud.config.uri=http://127.0.0.1:7001`
+
+2. 客户端代码获取配置
+
+    * 使用 @Value("${key}") 来获得去配置文件中的配置项.
+
+        >@Value("${eureka.eureka-consumer-ribbon.value}")  
+        >private String eurekaConsumerRibbonValue;
 
 ### 如何保证Client与Server连接安全?
     
 * Client 端 bootstrap.properties 配置
 
-    `spring.cloud.config.username=config-center-user`
-
+    `spring.cloud.config.username=config-center-user`  
     `spring.cloud.config.password=12345678`
 
->    此处配置的账号密码对应Server端配置的账号密码:  
->    security.user.name=config-center-user  
->    security.user.password=12345678
+    >此处配置的账号密码对应Server端配置的账号密码:  
+    >security.user.name=config-center-user  
+    >security.user.password=12345678
