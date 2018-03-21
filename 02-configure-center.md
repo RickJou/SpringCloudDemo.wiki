@@ -25,3 +25,26 @@
     `security.user.name=config-center-user`  
     `security.user.password=12345678`
 
+### 客户端如何通过配置中心读取gitlab上的配置?
+
+    在于application.properties同级的目录下放置bootstrap.properties文件,程序在启动时,优先加载bootstrap.properties.
+
+    参考文件:
+    [bootstrap.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/eureka-consumer-ribbon/src/main/resources/bootstrap.properties)
+    读取 **common-config,eureka-consumer-ribbon** 两个目录下的配置文件
+
+    `spring.cloud.config.name=common-config,eureka-consumer-ribbon`
+
+    读取配置文件环境为**dev**
+
+    `spring.cloud.config.profile=dev`
+
+    读取配置文件分支为**master**
+
+    `spring.cloud.config.label=master`
+
+    配置中心(Srping Cloud Config)服务所在ip和对外提供服务的端口
+
+    `spring.cloud.config.uri=http://127.0.0.1:7001`
+
+
