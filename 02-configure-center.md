@@ -27,10 +27,16 @@
 
 ### 客户端如何通过配置中心读取gitlab上的配置?
 
+* 程序启动加载顺序说明
+
     在于application.properties同级的目录下放置bootstrap.properties文件,程序在启动时,优先加载bootstrap.properties.
 
-    参考文件:
+* 参考文件
+
     [bootstrap.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/eureka-consumer-ribbon/src/main/resources/bootstrap.properties)
+
+* 配置详解
+
     读取 **common-config,eureka-consumer-ribbon** 两个目录下的配置文件
 
     `spring.cloud.config.name=common-config,eureka-consumer-ribbon`
