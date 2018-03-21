@@ -23,6 +23,7 @@
     所有客户端都必须使用以下账号密码才能访问config server
 
     `security.user.name=config-center-user`  
+
     `security.user.password=12345678`
 
 ### 客户端如何通过配置中心读取gitlab上的配置?
@@ -53,4 +54,14 @@
 
     `spring.cloud.config.uri=http://127.0.0.1:7001`
 
+### 如何保证Client与Server连接安全?
+    
+* Client 端 bootstrap.properties 配置
 
+    `spring.cloud.config.username=config-center-user`
+
+    `spring.cloud.config.password=12345678`
+
+>    此处配置的账号密码对应Server端配置的账号密码:  
+>    security.user.name=config-center-user  
+>    security.user.password=12345678
