@@ -1,4 +1,4 @@
-### 重要配置
+### 服务端重要配置
 [application.properties](https://github.com/RickJou/SpringCloudDemo/blob/master/configure-center/src/main/resources/application.properties)
 
 ### 注意事项
