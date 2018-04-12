@@ -32,6 +32,21 @@ Spring Cloud程序快速接入SpringFox-swagger2
 `
 .apis(RequestHandlerSelectors.basePackage("com.demo.controller"))// 扫描该包下的所有需要在Swagger中展示的API，@ApiIgnore注解标注的除外  
 `
+
 3. 文档注解使用参考
 
 [注解使用参考](https://github.com/RickJou/SpringCloudDemo/tree/master/eureka-producer/src/main/java/com/demo/controller)
+
+4. 关于[swaggerui-eureka](https://github.com/RickJou/SpringCloudDemo/tree/master/swaggerui-eureka)
+
+默认情况下,每个微服务暴露的端口下,都会对外提供api访问(http:${host}:${port}/swagger-ui.html);也会对外提供json格式的openapi spec访问地址(http:${host}:${port}/v2/resource).
+
+这种情况在服务众多的情况下就是个灾难........,虽然swagger-ui可以通过查询openapi spec地址的方式进行显示,但是如果将spec导出那么代码和api又分离了,有违初衷.
+
+所以开发了swaggerui-eureka,因为所有微服务都是注册在 eureka上面,且api的地址是有规律可循的,即获取[]微服务实例uri+/swagger-ui.html]即可获取实时的所有在开发/测试环境的api.
+如图:(承认较丑,前端有几年没写了,有时间则修好看点....)
+
+![swaggerui-eureka界面展示](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/swaggerui-eureka%E7%95%8C%E9%9D%A2%E5%B1%95%E7%A4%BA%E5%9B%BE.png)
+
+
+
