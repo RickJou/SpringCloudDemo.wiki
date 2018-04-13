@@ -50,8 +50,21 @@ Spring Cloud程序快速接入SpringFox-swagger2
 
    ![swaggerui-eureka界面展示](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/swaggerui-eureka%E7%95%8C%E9%9D%A2%E5%B1%95%E7%A4%BA%E5%9B%BE.png)
 
-   a) 针对以上问题,在swagger2.8.0之后的版本发布之前,只能clone代码到本地,进行打包构建,然后覆盖本地maven仓库中的jar包.
+   a) 针对以上问题,在swagger2.8.0之后的版本发布之前,修改本地maven仓库中的jar包.  
+      springfox-swagger-ui-2.8.0.jar\META-INF\resources\webjars\springfox-swagger-ui\springfox.js
 
-   b) 实际上api非常多之后,下拉列表并不好用,也不能检索.后续可以再swaggerui-eureka上方加入快捷搜索栏.
+      > resources.forEach(resource => {  
+      >     resource.url = baseUrl + resource.url;  
+      > });
+
+      修改为  
+
+      > resources.forEach(resource => {  
+      >   if (resource.url.substring(0, 4) !== 'http') {  
+      >           resource.url = baseUrl + resource.url;  
+      >   }  
+      > });
+
+   b) 实际上api非常多之后,swaggerui自带的下拉列表并不好用,也不能检索.后续可以再swaggerui-eureka上方加入快捷搜索栏.
 
 
