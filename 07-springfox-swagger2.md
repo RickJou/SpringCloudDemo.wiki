@@ -37,9 +37,9 @@ Spring Cloud程序快速接入SpringFox-swagger2
 
 4. 关于[swaggerui-eureka](https://github.com/RickJou/SpringCloudDemo/tree/master/swaggerui-eureka)
 
-   默认情况下,每个微服务暴露的端口下
-   都会对外提供api访问(http:${host}:${port}/swagger-ui.html);
-   也会对外提供json格式的openapi spec访问地址(http:${host}:${port}/v2/api-docs).
+   默认情况下,每个微服务暴露的端口下 
+   > 会对外提供api访问(http:${host}:${port}/swagger-ui.html);  
+   > 会对外提供json格式的openapi spec访问地址(http:${host}:${port}/v2/api-docs).
 
    这种情况在服务众多的情况下就是个灾难........,虽然swagger-ui可以通过查询openapi spec地址的方式进行显示,但是如果将spec导出那么代码和api又分离了,有违初衷.
 
