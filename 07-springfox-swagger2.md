@@ -43,12 +43,15 @@ Spring Cloud程序快速接入SpringFox-swagger2
 
    这种情况在服务众多的情况下就是个灾难........,虽然swagger-ui可以通过查询openapi spec地址的方式进行显示,但是如果将spec导出那么代码和api又分离了,有违初衷.
 
-   虽然swagger提供了以添加SwaggerResource的方式,在界面上方显示所有服务的spec,但是在使用swagger进行接口测试时,相同的服务将会合并,无法做到针对指定部署到服务的机器发起请求.并且管理所有服务的路由也要耦合到业务网关中.
+   虽然swagger提供了以添加SwaggerResource的方式,在界面上方显示所有服务的spec,但是在使用swagger进行接口测试时,相同的服务将会合并,无法做到针对指定部署到服务的机器发起请求.并且管理所有服务的路由也要耦合到业务网关中.并且最新的springfox-swagger-ui 2.8.0 Release版本发布之后才修复了[#issues2235](https://github.com/springfox/springfox/issues/2235)多个api文档在不同ip的机器上无法正确路由的问题.遗憾的是时隔3个月了(本文编写时),仍然没有发布小的release版本.
 
-   基于以上考虑,所以开发了swaggerui-eureka,因为所有微服务都是注册在 eureka上面,且api的地址是有规律可循的,即获取[]微服务实例uri+/swagger-ui.html]即可获取实时的所有在开发/测试环境的api.
+   基于以上考虑,所以开发了swaggerui-eureka,因为所有微服务都是注册在 eureka上面,且api的地址是有规律可循的,即获取微服务实例uri+/swagger-ui.html]即可获取实时的所有在开发/测试环境的api.
 如图:(承认较丑,前端有几年没写了,有时间则修好看点....)
 
    ![swaggerui-eureka界面展示](https://github.com/RickJou/SpringCloudDemo/blob/master/wiki%E8%B5%84%E6%BA%90%E6%96%87%E4%BB%B6/swaggerui-eureka%E7%95%8C%E9%9D%A2%E5%B1%95%E7%A4%BA%E5%9B%BE.png)
 
+   a) 针对以上问题,在swagger2.8.0之后的版本发布之前,只能clone代码到本地,进行打包构建.
+
+   b) 实际上api非常多之后,下拉列表并不好用,也不能检索.后续可以再swaggerui-eureka上方加入快捷搜索栏.
 
 
